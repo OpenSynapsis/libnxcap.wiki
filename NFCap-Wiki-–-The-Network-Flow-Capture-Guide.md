@@ -1,5 +1,3 @@
-# NFCap Wiki – The Network Flow Capture Guide
-
 Welcome to the NFCap Wiki, your comprehensive resource for understanding, implementing, and optimizing NFCap, a flow-oriented network traffic capture and feature extraction tool. This wiki provides detailed documentation on the NFCap probe, its architecture, setup, configuration, and integration with machine learning and security applications.
 
 Whether you’re a developer, researcher, or network security professional, this wiki will guide you through:
