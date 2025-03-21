@@ -1,1 +1,15 @@
-Test
+# NFCap Wiki Sidebar
+
+- [Home](./Home.md)
+- [Introduction to NFCap](./Introduction-to-NFCap.md)
+- [NFCap vs. PCAP](./NFCap-vs-PCAP.md)
+- [NFCap Flow Format](./NFCap-Flow-Format.md)
+- [Installation Guide](./Installation-Guide.md)
+- [Configuration Guide](./Configuration-Guide.md)
+- [Feature Extraction for ML Applications](./Feature-Extraction-for-ML.md)
+- [Performance Tuning](./Performance-Tuning.md)
+- [Integration with Security Applications](./Integration-with-Security-Applications.md)
+- [Case Studies and Success Stories](./Case-Studies.md)
+- [Community and Contribution](./Community-and-Contribution.md)
+- [FAQs and Troubleshooting](./FAQs-and-Troubleshooting.md)
+- [Glossary of Terms](./Glossary.md)
