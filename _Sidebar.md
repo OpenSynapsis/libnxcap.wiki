@@ -1,6 +1,6 @@
 # NFCap Wiki Sidebar
 
-- [Home](./Home.md)
+- [Home](./Home)
 - [Introduction to NFCap](./Introduction-to-NFCap.md)
 - [NFCap vs. PCAP](./NFCap-vs-PCAP.md)
 - [NFCap Flow Format](./NFCap-Flow-Format.md)
