@@ -1,6 +1,6 @@
 ## Abstract
 
-This document summarizes the efficiency gains of NFCap's flow-based lookup compared to PCAP, emphasizing reduced computational overhead and improved scalability.
+This page summarizes the efficiency gains of NFCap's flow-based lookup compared to PCAP, emphasizing reduced computational overhead and improved scalability.
 
 ## Table of Contents
 
