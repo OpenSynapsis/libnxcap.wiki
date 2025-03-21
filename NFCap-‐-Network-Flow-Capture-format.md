@@ -38,15 +38,15 @@ NFCap is structured to enhance the efficiency of flow-based network analysis. It
 
 - **Description**: Defines a flow entity that groups related packets.
 - **Fields**:
-  - `Flow ID`: Unique identifier for the flow (e.g. suricata community_id).
-  - `Flow Index`: Index of the flow in .nfcap file.
+  - `ID`: Unique identifier for the flow (e.g. suricata community_id).
+  - `Index`: Index of the flow in .nfcap file.
   - `Src_IP`: IP address of the flow's source.
   - `Dst_IP`: IP address of the flow's destination.
   - `Protocol`: Network protocol used (e.g., TCP, UDP).
   - `Src_Port`: Source port of the flow's TCP/UDP layer.
   - `Dst_Port`: Destination port of the flow's TCP/UDP layer.
   - `Packet_Flags_Type`: Define the flagging mechanism used in packets' `Flags` field.
-  - `Start Time`: Timestamp of the first packet in the flow (relative to start date of capture?).
+  - `Start_Time`: Timestamp of the first packet in the flow (relative to start date of capture?).
   - `Duration`: Total duration of the flow.
 
 ## Flow Lookup Mechanism
