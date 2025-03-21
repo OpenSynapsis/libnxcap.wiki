@@ -1,4 +1,4 @@
-# Table of Content
+# Table of Contents
 
 1. [Home](Home)
 2. [Introduction to NFCap](Introduction-to-NFCap)
