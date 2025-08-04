@@ -1,11 +1,11 @@
 ## Abstract
 
-NFCap is a network flow capture format designed to efficiently group packets within flow entities, provide faster flow-lookup, and avoid repetition of header information across multiple packets. This document outlines the structure and records used in the NFCap format, including its applications in machine learning tasks.
+Nxcap is a network flow capture format designed to efficiently group packets within flow entities, provide faster flow-lookup, and avoid repetition of header information across multiple packets. This document outlines the structure and records used in the Nxcap format, including its applications in machine learning tasks.
 
 ## Table of Contents
 
 1. [Introduction](#introduction)
-2. [NFCap Format Overview](#nfcap-format-overview)
+2. [Nxcap Format Overview](#nxcap-format-overview)
 3. [Records](#records)
     - [Packet Record](#packet-record)
     - [Flow Record](#flow-record)
@@ -17,11 +17,11 @@ NFCap is a network flow capture format designed to efficiently group packets wit
 
 ## Introduction
 
-NFCap aims to optimize network traffic analysis by organizing packets into flows and reducing redundant header information. This format is particularly useful for analysis tasks, especially machine learning applications.
+Nxcap aims to optimize network traffic analysis by organizing packets into flows and reducing redundant header information. This format is particularly useful for analysis tasks, especially machine learning applications.
 
-## NFCap Format Overview
+## Nxcap Format Overview
 
-NFCap is structured to enhance the efficiency of flow-based network analysis. It consists of several key records that define the structure and content of captured network data.
+Nxcap is structured to enhance the efficiency of flow-based network analysis. It consists of several key records that define the structure and content of captured network data.
 
 ## Records
 
@@ -39,7 +39,7 @@ NFCap is structured to enhance the efficiency of flow-based network analysis. It
 - **Description**: Defines a flow entity that groups related packets.
 - **Fields**:
   - `ID`: Unique identifier for the flow (e.g. suricata community_id).
-  - `Index`: Index of the flow in .nfcap file.
+  - `Index`: Index of the flow in .nxcap file.
   - `Src_IP`: IP address of the flow's source.
   - `Dst_IP`: IP address of the flow's destination.
   - `Protocol`: Network protocol used (e.g., TCP, UDP).
@@ -51,7 +51,7 @@ NFCap is structured to enhance the efficiency of flow-based network analysis. It
 
 ## Flow Lookup Mechanism
 
-NFCap employs an efficient flow-lookup mechanism to quickly identify and retrieve packets associated with a specific flow. This is achieved through indexing and optimized data structures.
+Nxcap employs an efficient flow-lookup mechanism to quickly identify and retrieve packets associated with a specific flow. This is achieved through indexing and optimized data structures.
 
 ## Use Cases
 
@@ -61,7 +61,7 @@ NFCap employs an efficient flow-lookup mechanism to quickly identify and retriev
 
 ## Conclusion
 
-NFCap provides a structured and efficient format for capturing and analyzing network flows. Its design reduces redundancy and enhances lookup performance, making it suitable for various network analysis tasks.
+Nxcap provides a structured and efficient format for capturing and analyzing network flows. Its design reduces redundancy and enhances lookup performance, making it suitable for various network analysis tasks.
 
 ## References
 

@@ -1,9 +1,9 @@
 # Table of Contents
 
 1. [Home](Home)
-2. [Introduction to NFCap](Introduction-to-NFCap)
-3. [NFCap vs. PCAP](NFCap-vs-PCAP)
-4. [NFCap Flow Format](NFCap-Flow-Format)
+2. [Introduction to Nxcap](Introduction-to-Nxcap)
+3. [Nxcap vs. PCAP](Nxcap-vs-PCAP)
+4. [Nxcap Flow Format](Nxcap-Flow-Format)
 5. [Installation Guide](Installation-Guide)
 6. [Configuration Guide](Configuration-Guide)
 7. [Feature Extraction for ML Applications](Feature-Extraction-for-ML)
